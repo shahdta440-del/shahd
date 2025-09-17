@@ -1,0 +1,36 @@
+
+
+body {
+    font-family: sans-serif;
+    
+    background-color:rgb(232, 217, 237);
+}
+
+
+.ws_images img {
+   
+    width: 100%;
+    height: 550px;
+    padding: 30px ;
+    margin: 10px ;
+    box-shadow: inset;
+
+}
+
+
+
+header {color:rgb(117, 23, 111); ;
+    text-align: center;
+    margin-bottom: 20px;
+}
+ footer {
+   
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    text-align: center;
+    background-color: rgb(124, 65, 120);
+    color: white;
+    padding: 15px 0;
+    font-size: 1rem;
+    z-index: 1000; }

@@ -1,0 +1,149 @@
+.logo-img {
+  height: 60px;
+  width: auto;
+  position: fixed;
+  top: 10px;
+  right: 20px;
+  z-index: 1000;
+}
+
+@media (max-width: 767px) {
+  .logo-img {
+    height: 40px;
+    top: 8px;
+    right: 10px;
+  }
+}
+
+.content-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 30px auto;
+    width: 90%;
+    max-width: 700px;
+}
+
+
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: rgb(232, 217, 237);
+  transition: background-color 0.4s ease;
+}
+
+header {
+  color: rgb(117, 23, 111);
+  text-align: center;
+  text-shadow: rgb(248, 226, 226);
+  padding: 20px 0;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+header h5 {
+  font-size: 1.5rem;
+}
+
+.content-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 30px auto;
+  width: 90%;
+  max-width: 700px;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+  border: 2px solid rgb(117, 23, 111);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.content-box p {
+  text-align: center;
+  font-size: 1.2em;
+  color: #333;
+  line-height: 1.6;
+  padding: 20px;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+  border: 2px solid rgb(117, 23, 111);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.content-box p:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+video {
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+  border-radius: 8px;
+}
+
+footer {
+  text-align: center;
+  margin-top: 40px;
+  padding: 20px;
+  background-color: rgb(111, 63, 108);
+  color: white;
+  font-size: 1.1em;
+  border-top: 2px solid #fff;
+}
+
+
+@media (min-width: 1025px) {
+  body {
+    background-color: rgb(232, 217, 237); 
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) {
+  body {
+    background-color: #ffe4e1; 
+  }
+
+  header h1 {
+    font-size: 2.2rem;
+  }
+
+  header h5 {
+    font-size: 1.4rem;
+  }
+
+  .content-box {
+    width: 95%;
+  }
+}
+
+@media (max-width: 767px) {
+  body {
+    background-color: #f0fff0; 
+  }
+
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  header h5 {
+    font-size: 1.2rem;
+  }
+
+  .content-box p {
+    font-size: 1em;
+    padding: 10px;
+  }
+
+  footer {
+    font-size: 1em;
+    padding: 15px;
+    background-color:  rgb(124, 65, 120);;
+  }
+}
